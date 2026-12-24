@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://sangsu-room-note.best-samseong-hotplace.xyz/sitemap.xml
 Sitemap: https://sangsu-room-note.best-samseong-hotplace.xyz/sitemap-pages.xml
+
